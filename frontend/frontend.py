@@ -21,4 +21,4 @@ if st.button("check"):
         else:
             st.error(f"Error {r.status_code}")
     except requests.exceptions.RequestException:
-        st.error("API unreachableor waking up , try again in 30s.")
+        st.error("API unreachable waking up , try again in 30s.")
