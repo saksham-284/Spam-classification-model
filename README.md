@@ -96,6 +96,3 @@ Rate limit: 20 requests per minute per IP (`429` when exceeded).
 ## Limitations
 
 - Trained on one dataset, so it may not carry over to other kinds of messages.
-- Bag-of-words ignores word order and context.
-- Free-tier hosting means cold starts after inactivity.
-- The model is saved with pickle: only load `.pkl` files you created yourself, since unpickling untrusted files can run arbitrary code. Pin the same scikit-learn version as in `requirements.txt`.
